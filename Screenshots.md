@@ -1,5 +1,6 @@
 ## Telegram
 
+![06A02AE6-3D08-4C1A-8AA9-5BFBD3092FDB](https://user-images.githubusercontent.com/8766259/219473419-2651d91e-8684-466b-ba47-c326d4589d33.png)
 
 ## Discord
 ![46646108-ACE1-4F78-B09C-04F14DB323A8](https://user-images.githubusercontent.com/8766259/219464709-bd38d424-ed87-4ba5-88cb-76f1738b95a4.png)
