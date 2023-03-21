@@ -1,4 +1,5 @@
 ## Main Release 
+Stable version
 - Main Branch
 - Tag latest
 ### Docker
@@ -9,6 +10,7 @@
 python3 bot.py
 
 ## Prerelease
+Version for early fix & development activities
 - Dev Branch
 - Tag nightly
 ### Docker
