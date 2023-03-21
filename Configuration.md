@@ -53,7 +53,7 @@ This part cover, the messaging platform bot config:
 
 ## CEX
 CEFI information of your exchange, refer to [CCXT documentation](https://docs.ccxt.com/)
-* name: CCXT id of the CEFI exchange, refer to https://docs.ccxt.com/#/Exchange-Markets for you exchange id (e.g. Binance id is `binance`)
+* name: CCXT id of the CEFI exchange, refer to https://docs.ccxt.com/#/Exchange-Markets for you exchange id (e.g. Binance id is `binance`). The value is used in defaultex global config to load it at the start. 
 * api: API key of your CEFI exchange
 * secret: API secret of your CEFI exchange
 * password: API password of your CEFI exchange (for some exchange such as Kucoin)
@@ -74,6 +74,25 @@ CEFI information of your exchange, refer to [CCXT documentation](https://docs.cc
 ```
 
 ## DEX
+DEFI information of your exchange, refer to [CCXT documentation](https://docs.ccxt.com/)
+* name: Name/Nickname of the DEX exchange. The value is used in defaultex global config to load it at the start. 
+* walletaddress: your wallet public address (e.g 0xb794f5ea0ba39494ce839613fffba74279579268)
+* privatekey: your private key. ⛔YOU MUST NOT SHARE THIS KEY.⛔ How to get your private key: https://support.metamask.io/hc/en-us/articles/360015289632-How-to-export-an-account-s-private-key)
+* version: SWAP method, value must be `uni_v2`, `1inch_v5`, `uni_v3`, `1inch_limitorder_v2` or `0x_limitorder_v4`
+* * uni_v2: Router based on Uniswap Version 2, use swapExactTokensForTokens contract method for swap
+* * 1inch_v5: use 1inch swap api contract method for swapping https://docs.1inch.io/docs/aggregation-protocol/api/swap-params
+* * 🚧uni_v3: Router based on Uniswap Version 3, use swapExactInputMultihop contract method for swap
+* * 🚧1inch_limitorder_v2: Limit order using 1inch protocol https://docs.1inch.io/docs/limit-order-protocol/smart-contract/LimitOrderProtocol
+* * 🚧0x_limitorder_v4:  Limit order using 0x protocol https://protocol.0x.org/en/latest/basics/orders.html
+* networkprovider": URL without HTTPS:// of your RPC provider
+* router": router contract reference (e.g 0x10ED43C718714eb63d5aA57B78B54704E256024E for pancakeswap)
+* testmode": Boolean to activate or deactivate testnet mode
+* abiurl: URL of the chain scanner to retrieve ABI data (e.g. https://api.bscscan.com/api for BSC)
+* abiurltoken: API token of the chain scanner to retrieve ABI data
+* basesymbol: default token you want to use such as BUSD, USDC, etc.
+* gasLimit: Gas limit for a given swap transaction
+* gasPrice: Gas price of the transsaction (refer to https://cointool.app/gasPrice/eth)
+* chainId: Id of the blockchain (refer to https://chainlist.org/)
 
 ```
     "dex":
