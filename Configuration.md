@@ -1,4 +1,5 @@
-Config is located in config/db.json
+## Part 0 Name and Location
+Config is name db.json and must be located in config folder
 Sample: https://github.com/mraniki/tt/blob/main/config/sample_db.json
 
 ## Part 1 Global
