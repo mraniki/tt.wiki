@@ -1,5 +1,5 @@
 ## Name and Location
-Config is name db.json and must be located in config folder
+Filename must be db.json and must be located in config folder
 Sample: https://github.com/mraniki/tt/blob/main/config/sample_db.json
 
 ## Global
