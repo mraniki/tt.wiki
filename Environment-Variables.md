@@ -1,1 +1,1 @@
-[env sample](config/env.sample)
+[env sample](https://github.com/mraniki/tt/blob/main/config/env.sample)
