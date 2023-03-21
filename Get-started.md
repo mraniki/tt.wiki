@@ -1,4 +1,4 @@
-## Talky Trader
+## get started
 
 
 ### What is Docker?  
