@@ -1,3 +1,8 @@
+
+### What is Python?
+ - https://www.programiz.com/python-programming/first-program
+
+
 ### What is Docker?  
 - https://docs.docker.com/get-started/
 
@@ -5,6 +10,6 @@
 
 
 
-### Need help?
+### Need help? Any Questions ?
  - https://github.com/mraniki/tt/discussions/49
 
