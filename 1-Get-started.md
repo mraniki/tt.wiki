@@ -10,7 +10,7 @@
 
 
 ### What is .env
-https://dev.to/jakewitcher/using-env-files-for-environment-variables-in-python-applications-55a1
+- https://dev.to/jakewitcher/using-env-files-for-environment-variables-in-python-applications-55a1
 
 
 ### Need help? Any Questions ?
