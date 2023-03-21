@@ -8,13 +8,15 @@
 
 - https://m.youtube.com/watch?v=iqqDU2crIEQ
 
-## install the bot 
+## install
 
-### via Docker
+### Docker
+`docker push mraniki/tt:latest` or `docker pull ghcr.io/mraniki/tt:latest`
 
-### via local
+### Local
+`git clone https://github.com/mraniki/tt:main && pip install -r requirements.txt`
+python3 bot.py
 
-
-### Need help? Any Questions ?
+## Need help? Any Questions ?
  - https://github.com/mraniki/tt/discussions/49
 
