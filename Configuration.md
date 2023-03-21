@@ -1,8 +1,8 @@
-## Part 0 Name and Location
+## Name and Location
 Config is name db.json and must be located in config folder
 Sample: https://github.com/mraniki/tt/blob/main/config/sample_db.json
 
-## Part 1 Global
+## Global
 This part cover generic parameters:
 * defaultenv: name of the messaging platform nickname being used for the bot start. the name must be listed in the bot part of the config
 * defaultex: Exchange being loaded as default value, the exchange must be listed in the DEX or CEX config part
@@ -18,7 +18,7 @@ This part cover generic parameters:
         }
     },
 ```
-## Part 2 Bot
+## Bot
 This part cover, the messaging platform bot config:
 * service: name of the messaging platfrom where the bot has been created, value expected: matrix, tgram, telethon and discord
 * token: bot token created (e.g. Xgewt543S1243645646O)
@@ -48,5 +48,50 @@ This part cover, the messaging platform bot config:
             "webhook_token":"",
             "api_id":"",
             "api_hash":""
+        },
+```
+
+## CEX
+CEFI information of your exchange, refer to [CCXT documentation](https://docs.ccxt.com/)
+* name: CCXT id of the CEFI exchange, refer to https://docs.ccxt.com/#/Exchange-Markets for you exchange id (e.g. Binance id is `binance`)
+* api: API key of your CEFI exchange
+* secret: API secret of your CEFI exchange
+* password: API password of your CEFI exchange (for some exchange such as Kucoin)
+* testmode: Boolean to define sandbox (test) status of the configuration
+* defaultType: market type. Value must be `spot`, `future`, `margin`, `swap` and `option`
+* ordertype: order type, Value can be `market`, `limit` or undefined/None/null
+```
+        "1":
+        {
+            "name": "huobi",
+            "api": "abc",
+            "secret": "abc",
+            "password": "",
+            "testmode": "False",
+            "defaultType": "future",
+            "ordertype": "MARKET"
+        }
+```
+
+## DEX
+
+```
+    "dex":
+    {
+        "1":
+        {
+            "name": "pancake",
+            "walletaddress": "abc",
+            "privatekey": "abc",
+            "version": "uni_v2",
+            "networkprovider": "bsc-dataseed.binance.org",
+            "router": "0x10ED43C718714eb63d5aA57B78B54704E256024E",
+            "testmode": "False",
+            "abiurl":"https://api.bscscan.com/api",
+            "abiurltoken":"abc",
+            "basesymbol":"BUSD",
+            "gasLimit":"300000",
+            "gasPrice":"5",
+            "chainId":"56"
         },
 ```
