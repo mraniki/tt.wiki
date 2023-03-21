@@ -9,6 +9,9 @@
 - https://m.youtube.com/watch?v=iqqDU2crIEQ
 
 
+### What is .env
+https://dev.to/jakewitcher/using-env-files-for-environment-variables-in-python-applications-55a1
+
 
 ### Need help? Any Questions ?
  - https://github.com/mraniki/tt/discussions/49
