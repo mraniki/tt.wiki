@@ -24,6 +24,15 @@ Variables for bot parameter (TG/DISCORD only)
 
 Variables for FAST API webserver port and IP 
 
-* TOKENLIST='https://raw.githubusercontent.com/mraniki/tokenlist/main/testnet.json'
+* TESTTOKENLIST
 
-Variable for custom testnet tokenlist
+Variable for a custom testnet tokenlist following tokenlist.org format
+example:
+ - https://raw.githubusercontent.com/mraniki/tokenlist/main/testnet.json
+
+* TOKENLIST
+
+Variable for custom tokenlist following tokenlist.org format
+example: 
+ - https://raw.githubusercontent.com/viaprotocol/tokenlists/main/all_tokens/all.json
+ - https://raw.githubusercontent.com/mraniki/tokenlist/main/all.json
