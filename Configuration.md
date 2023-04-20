@@ -1,3 +1,6 @@
+#outdated info. To be updated
+
+
 ## Name and Location
 Filename must be db.json and must be located in config folder
 Sample: https://github.com/mraniki/tt/blob/main/config/sample_db.json
