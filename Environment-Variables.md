@@ -1,9 +1,13 @@
 ## What is .env
 - https://dev.to/jakewitcher/using-env-files-for-environment-variables-in-python-applications-55a1
 
-## TT .env
+##What is Dynaconf 
+- https://www.dynaconf.com
+
+## Settings sample:
 ### Sample
- - https://github.com/mraniki/tt/blob/main/config/example.env
+- https://github.com/mraniki/tt/blob/main/config/example_settings.toml
+- https://github.com/mraniki/tt/blob/main/config/example.env
 
 ### Details
 [CEX01]
