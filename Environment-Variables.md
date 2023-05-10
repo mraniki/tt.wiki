@@ -28,7 +28,7 @@ cex_ordertype = 'MARKET'
 action_identifier = "BUY MOON"
 
 [DEX01]
-#DISCORD BOT on ethereum chain using uniswap v2 router and protocol
+#DISCORD BOT on optimism chain using uniswap v2 router and protocol
 # ENV_FOR_DYNACONF="DEX01" # 
 bot_token = '9238409284302'
 bot_channel_id = '293840284309'
