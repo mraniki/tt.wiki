@@ -10,7 +10,7 @@
 - https://github.com/mraniki/tt/blob/main/config/example.env
 
 ### Details
-`[CEX01]
+```[CEX01]
 # TELEGRAM BOT for Binance
 # ENV_FOR_DYNACONF="CEX01" # 
 bot_token = '28409238409'
@@ -38,4 +38,4 @@ discord_webhook_token = '32423423'
 dex_chain_id = 10
 dex_wallet_address = '4234234234'
 dex_private_key = '234234234'
-dex_block_explorer_api = '42342342342'`
+dex_block_explorer_api = '42342342342'```
