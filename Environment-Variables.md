@@ -1,10 +1,10 @@
 ## What is .env
 - https://dev.to/jakewitcher/using-env-files-for-environment-variables-in-python-applications-55a1
 
-##What is Dynaconf 
+## What is Dynaconf 
 - https://www.dynaconf.com
 
-##Config
+## Config
 Quick start approach: Update the env with your parameters start as a docker service. Parameter can be added as env or as settings.toml
 [example](src/example_settings.toml)
 Config is using [dynaconf](https://www.dynaconf.com) module. refer to its documentation for more details or https://github.com/mraniki/tt/wiki
