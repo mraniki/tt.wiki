@@ -4,6 +4,11 @@
 ##What is Dynaconf 
 - https://www.dynaconf.com
 
+##Config
+Quick start approach: Update the env with your parameters start as a docker service. Parameter can be added as env or as settings.toml
+[example](src/example_settings.toml)
+Config is using [dynaconf](https://www.dynaconf.com) module. refer to its documentation for more details or https://github.com/mraniki/tt/wiki
+
 ## Settings sample:
 ### Sample
 - https://github.com/mraniki/tt/blob/main/config/example_settings.toml
