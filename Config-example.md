@@ -1,0 +1,1 @@
+[config example](https://github.com/mraniki/dxsp/blob/main/examples/example_settings.toml)
