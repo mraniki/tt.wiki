@@ -1,1 +1,1 @@
-[config example](https://github.com/mraniki/dxsp/blob/main/examples/example_settings.toml)
+[config example](https://github.com/mraniki/tt/blob/main/examples/example_settings.toml)
