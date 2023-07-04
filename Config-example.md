@@ -1,1 +1,0 @@
-[Config example](https://github.com/mraniki/tt/blob/main/examples/example_settings.toml)
