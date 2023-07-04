@@ -1,6 +1,6 @@
 Welcome!
 
-ℹ️ Wiki available [here](https://app.gitbook.com/o/pAqda2So5ezB5MhsRnis/s/vBeevJW9Deb8MxwINHFo/)
+ℹ️ Wiki available [here](https://talkytrader.github.io/TalkyUniverse/)
 
 🐛 If you find an issue you'd like to report, or otherwise have feedback, please [file a new Issue](https://github.com/mraniki/tt/issues/new).
 
